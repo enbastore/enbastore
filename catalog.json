@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T06:48:49.347Z",
+  "updatedAt": "2026-12-19T06:50:24.864Z",
   "sections": [
     {
       "id": "chains",
@@ -168,13 +168,13 @@
     },
     {
       "name": "محافظ جلد",
-      "price": "150",
+      "price": "555",
       "desc": "",
       "section": "wallets",
       "badge": "فيه طقم",
       "colors": [
         {
-          "hex": "#535D66",
+          "hex": "#535d66",
           "label": "كارت هولدر رمادي",
           "images": [
             "cardholder-grey-1.jpg",
@@ -192,7 +192,7 @@
           "price": "150"
         },
         {
-          "hex": "#C3BEBF",
+          "hex": "#c3bebf",
           "label": "كارت هولدر أبيض",
           "images": [
             "cardholder-white-1.jpg",
@@ -202,7 +202,7 @@
           "price": "150"
         },
         {
-          "hex": "#C2C0A9",
+          "hex": "#c2c0a9",
           "label": "كارت هولدر ذهبي",
           "images": [
             "cardholder-gold-1.jpg"
@@ -210,7 +210,7 @@
           "price": "150"
         },
         {
-          "hex": "#B86F65",
+          "hex": "#b86f65",
           "label": "طقم ٣ محافظ في علبة",
           "images": [
             "wallet-set-1.jpg",
