@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T07:20:53.121Z",
+  "updatedAt": "2026-12-19T07:21:01.906Z",
   "sections": [
     {
       "id": "chains",
@@ -42,81 +42,81 @@
   "products": [
     {
       "name": "سلسلة فضية",
-      "price": "150",
+      "price": "200",
       "desc": "",
       "section": "chains",
       "colors": [
         {
-          "hex": "#dbdcdb",
+          "hex": "#DBDCDB",
           "label": "بدون حلية",
           "images": [
             "chain-plain-4.jpg"
           ],
-          "price": "150"
+          "price": "200"
         },
         {
-          "hex": "#a1a19e",
+          "hex": "#A1A19E",
           "label": "حلية LV",
           "images": [
             "chain-lv-4.jpg"
           ],
-          "price": "150"
+          "price": "200"
         },
         {
-          "hex": "#e0e0dc",
+          "hex": "#E0E0DC",
           "label": "حلية بيضاوية",
           "images": [
             "chain-oval-4.jpg"
           ],
-          "price": "150"
+          "price": "200"
         },
         {
-          "hex": "#d7d8d8",
+          "hex": "#D7D8D8",
           "label": "حلية وردة",
           "images": [
             "chain-flower-4.jpg"
           ],
-          "price": "150"
+          "price": "200"
         },
         {
-          "hex": "#8a8b86",
+          "hex": "#8A8B86",
           "label": "حلية برسيم",
           "images": [
             "chain-clover-4.jpg"
           ],
-          "price": "150"
+          "price": "230"
         },
         {
-          "hex": "#aaaba6",
+          "hex": "#AAABA6",
           "label": "حلية مربعة",
           "images": [
             "chain-checker-4.jpg"
           ],
-          "price": "150"
+          "price": "200"
         },
         {
-          "hex": "#e3e4e4",
+          "hex": "#E3E4E4",
           "label": "حلية مثلثة",
           "images": [
             "chain-triangle-4.jpg"
           ],
-          "price": "150"
+          "price": "200"
         },
         {
-          "hex": "#d9d9d6",
+          "hex": "#D9D9D6",
           "label": "حلية نجمة",
           "images": [
             "chain-star-4.jpg"
           ],
-          "price": "150"
+          "price": "230"
         },
         {
-          "hex": "#d6d7d5",
+          "hex": "#D6D7D5",
           "label": "حلية دائرية",
           "images": [
             "chain-pendant-4.jpg"
           ],
-          "price": "150"
+          "price": "230"
         }
       ]
     },
@@ -153,6 +153,20 @@
       ]
     },
     {
+      "name": "دلاية فضية دائرية",
+      "price": "200",
+      "desc": "",
+      "section": "pendants",
+      "colors": [
+        {
+          "hex": "#C9CAC6",
+          "images": [
+            "charm-round-1.jpg"
+          ]
+        }
+      ]
+    },
+    {
       "name": "محافظ جلد",
       "price": "150",
       "desc": "",
@@ -160,7 +174,7 @@
       "badge": "فيه طقم",
       "colors": [
         {
-          "hex": "#535d66",
+          "hex": "#535D66",
           "label": "كارت هولدر رمادي",
           "images": [
             "cardholder-grey-1.jpg",
@@ -178,7 +192,7 @@
           "price": "150"
         },
         {
-          "hex": "#c3bebf",
+          "hex": "#C3BEBF",
           "label": "كارت هولدر أبيض",
           "images": [
             "cardholder-white-1.jpg",
@@ -188,7 +202,7 @@
           "price": "150"
         },
         {
-          "hex": "#c2c0a9",
+          "hex": "#C2C0A9",
           "label": "كارت هولدر ذهبي",
           "images": [
             "cardholder-gold-1.jpg"
@@ -196,7 +210,7 @@
           "price": "150"
         },
         {
-          "hex": "#b86f65",
+          "hex": "#B86F65",
           "label": "طقم ٣ محافظ في علبة",
           "images": [
             "wallet-set-1.jpg",
@@ -213,7 +227,7 @@
       "section": "watches",
       "colors": [
         {
-          "hex": "#c9d8d5",
+          "hex": "#C9D8D5",
           "label": "فضية",
           "images": [
             "watch-silver-1.jpg"
@@ -221,7 +235,7 @@
           "price": "550"
         },
         {
-          "hex": "#d1cfbc",
+          "hex": "#D1CFBC",
           "label": "بحزام أزرق",
           "images": [
             "watch-duo-1.jpg"
@@ -229,7 +243,7 @@
           "price": "650"
         },
         {
-          "hex": "#aea37d",
+          "hex": "#AEA37D",
           "label": "ذهبية",
           "images": [
             "watch-gold-1.jpg"
@@ -240,41 +254,37 @@
     },
     {
       "name": "حزام",
-      "price": "150",
+      "price": "300",
       "desc": "",
       "section": "belts",
       "colors": [
         {
-          "hex": "#6b4a32",
+          "hex": "#6B4A32",
           "label": "بني",
           "images": [
             "belt-set-1.jpg"
-          ],
-          "price": ""
+          ]
         },
         {
-          "hex": "#cbcac5",
+          "hex": "#CBCAC5",
           "label": "أوف وايت",
           "images": [
             "belt-set-1.jpg"
-          ],
-          "price": ""
+          ]
         },
         {
-          "hex": "#2a4e9b",
+          "hex": "#2A4E9B",
           "label": "أزرق",
           "images": [
             "belt-set-1.jpg"
-          ],
-          "price": ""
+          ]
         },
         {
-          "hex": "#e8e8e8",
+          "hex": "#E8E8E8",
           "label": "أبيض",
           "images": [
             "belt-set-1.jpg"
-          ],
-          "price": ""
+          ]
         }
       ]
     },
