@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T06:50:24.864Z",
+  "updatedAt": "2026-12-19T06:51:14.261Z",
   "sections": [
     {
       "id": "chains",
@@ -168,7 +168,7 @@
     },
     {
       "name": "محافظ جلد",
-      "price": "555",
+      "price": "150",
       "desc": "",
       "section": "wallets",
       "badge": "فيه طقم",
