@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T06:59:54.877Z",
+  "updatedAt": "2026-12-19T07:00:06.347Z",
   "sections": [
     {
       "id": "chains",
@@ -222,7 +222,7 @@
     },
     {
       "name": "ساعة",
-      "price": "545",
+      "price": "550",
       "desc": "",
       "section": "watches",
       "colors": [
