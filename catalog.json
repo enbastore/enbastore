@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T06:51:14.261Z",
+  "updatedAt": "2026-12-19T06:59:54.877Z",
   "sections": [
     {
       "id": "chains",
@@ -222,12 +222,12 @@
     },
     {
       "name": "ساعة",
-      "price": "550",
+      "price": "545",
       "desc": "",
       "section": "watches",
       "colors": [
         {
-          "hex": "#C9D8D5",
+          "hex": "#c9d8d5",
           "label": "فضية",
           "images": [
             "watch-silver-1.jpg"
@@ -235,7 +235,7 @@
           "price": "550"
         },
         {
-          "hex": "#D1CFBC",
+          "hex": "#d1cfbc",
           "label": "بحزام أزرق",
           "images": [
             "watch-duo-1.jpg"
@@ -243,7 +243,7 @@
           "price": "650"
         },
         {
-          "hex": "#AEA37D",
+          "hex": "#aea37d",
           "label": "ذهبية",
           "images": [
             "watch-gold-1.jpg"
@@ -377,116 +377,6 @@
   ],
   "settings": {
     "whatsapp": "201150786407",
-    "about": "👑 𝐄𝐍𝐁𝐀 𝐒𝐓𝐎𝐑𝐄\nWelcome 💸👑\n✨ Your Style, Your Identity.\n⌚ Watches | 💎 Accessories\n🧢 Caps | 👜 Bags | 💼 Clutches | 🩳 Boxers | 🩴 Slippers\n🔥 Everything You Need in One Place\n💎 Be Stylish • Be Different\n📩 For Orders & Inquiries: DM",
-    "delivery": [
-      {
-        "area": "القاهرة",
-        "price": 60
-      },
-      {
-        "area": "الجيزة",
-        "price": 60
-      },
-      {
-        "area": "القليوبية",
-        "price": 70
-      },
-      {
-        "area": "الغربية",
-        "price": 70
-      },
-      {
-        "area": "الدقهلية",
-        "price": 70
-      },
-      {
-        "area": "الشرقية",
-        "price": 70
-      },
-      {
-        "area": "دمياط",
-        "price": 70
-      },
-      {
-        "area": "كفر الشيخ",
-        "price": 70
-      },
-      {
-        "area": "البحيرة",
-        "price": 70
-      },
-      {
-        "area": "المنوفية",
-        "price": 70
-      },
-      {
-        "area": "بورسعيد",
-        "price": 70
-      },
-      {
-        "area": "الإسماعيلية",
-        "price": 70
-      },
-      {
-        "area": "السويس",
-        "price": 70
-      },
-      {
-        "area": "الإسكندرية",
-        "price": 80
-      },
-      {
-        "area": "بني سويف",
-        "price": 160
-      },
-      {
-        "area": "الفيوم",
-        "price": 160
-      },
-      {
-        "area": "المنيا",
-        "price": 160
-      },
-      {
-        "area": "أسيوط",
-        "price": 160
-      },
-      {
-        "area": "سوهاج",
-        "price": 160
-      },
-      {
-        "area": "قنا",
-        "price": 160
-      },
-      {
-        "area": "الأقصر",
-        "price": 160
-      },
-      {
-        "area": "أسوان",
-        "price": 160
-      },
-      {
-        "area": "الوادي الجديد",
-        "price": 160
-      },
-      {
-        "area": "مطروح",
-        "price": 200
-      },
-      {
-        "area": "شمال سيناء",
-        "price": 200
-      },
-      {
-        "area": "جنوب سيناء",
-        "price": 200
-      },
-      {
-        "area": "البحر الأحمر",
-        "price": 200
-      }
-    ]
+    "about": "👑 𝐄𝐍𝐁𝐀 𝐒𝐓𝐎𝐑𝐄\nWelcome 💸👑\n✨ Your Style, Your Identity.\n⌚ Watches | 💎 Accessories\n🧢 Caps | 👜 Bags | 💼 Clutches | 🩳 Boxers | 🩴 Slippers\n🔥 Everything You Need in One Place\n💎 Be Stylish • Be Different\n📩 For Orders & Inquiries: DM"
   }
 }
