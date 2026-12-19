@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T07:15:03.078Z",
+  "updatedAt": "2026-12-19T07:18:22.646Z",
   "sections": [
     {
       "id": "chains",
@@ -149,20 +149,6 @@
             "bracelet-a1-1.jpg"
           ],
           "price": "200"
-        }
-      ]
-    },
-    {
-      "name": "دلاية فضية دائرية",
-      "price": "200",
-      "desc": "",
-      "section": "pendants",
-      "colors": [
-        {
-          "hex": "#C9CAC6",
-          "images": [
-            "charm-round-1.jpg"
-          ]
         }
       ]
     },
