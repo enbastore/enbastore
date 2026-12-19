@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T07:21:01.906Z",
+  "updatedAt": "2026-12-19T07:31:55.535Z",
   "sections": [
     {
       "id": "chains",
@@ -42,7 +42,7 @@
   "products": [
     {
       "name": "سلسلة فضية",
-      "price": "200",
+      "price": "150",
       "desc": "",
       "section": "chains",
       "colors": [
@@ -52,7 +52,7 @@
           "images": [
             "chain-plain-4.jpg"
           ],
-          "price": "200"
+          "price": "150"
         },
         {
           "hex": "#A1A19E",
@@ -60,7 +60,7 @@
           "images": [
             "chain-lv-4.jpg"
           ],
-          "price": "200"
+          "price": "150"
         },
         {
           "hex": "#E0E0DC",
@@ -68,7 +68,7 @@
           "images": [
             "chain-oval-4.jpg"
           ],
-          "price": "200"
+          "price": "150"
         },
         {
           "hex": "#D7D8D8",
@@ -76,7 +76,7 @@
           "images": [
             "chain-flower-4.jpg"
           ],
-          "price": "200"
+          "price": "150"
         },
         {
           "hex": "#8A8B86",
@@ -84,7 +84,7 @@
           "images": [
             "chain-clover-4.jpg"
           ],
-          "price": "230"
+          "price": "150"
         },
         {
           "hex": "#AAABA6",
@@ -92,7 +92,7 @@
           "images": [
             "chain-checker-4.jpg"
           ],
-          "price": "200"
+          "price": "150"
         },
         {
           "hex": "#E3E4E4",
@@ -100,7 +100,7 @@
           "images": [
             "chain-triangle-4.jpg"
           ],
-          "price": "200"
+          "price": "150"
         },
         {
           "hex": "#D9D9D6",
@@ -108,7 +108,7 @@
           "images": [
             "chain-star-4.jpg"
           ],
-          "price": "230"
+          "price": "150"
         },
         {
           "hex": "#D6D7D5",
@@ -116,7 +116,7 @@
           "images": [
             "chain-pendant-4.jpg"
           ],
-          "price": "230"
+          "price": "150"
         }
       ]
     },
@@ -149,20 +149,6 @@
             "bracelet-a1-1.jpg"
           ],
           "price": "200"
-        }
-      ]
-    },
-    {
-      "name": "دلاية فضية دائرية",
-      "price": "200",
-      "desc": "",
-      "section": "pendants",
-      "colors": [
-        {
-          "hex": "#C9CAC6",
-          "images": [
-            "charm-round-1.jpg"
-          ]
         }
       ]
     },
@@ -254,7 +240,7 @@
     },
     {
       "name": "حزام",
-      "price": "300",
+      "price": "150",
       "desc": "",
       "section": "belts",
       "colors": [
